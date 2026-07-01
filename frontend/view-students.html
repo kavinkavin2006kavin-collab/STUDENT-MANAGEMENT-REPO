@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!--
+    view-students.html (View Students Table)
+    -----------------------------------------------------
+    Displays every student fetched from the backend
+    (GET /students) in a table. Each row has Edit and
+    Delete buttons that call PUT /students/{id} and
+    DELETE /students/{id}.
+    -----------------------------------------------------
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students - Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>Student Management System</h1>
+        <div class="nav-links">
+            <span>Welcome, <strong id="navUsername">User</strong></span>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add-student.html">Add Student</a>
+            <a href="view-students.html">View Students</a>
+            <a href="#" class="logout" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <div class="table-header-row">
+                <div>
+                    <h2 class="page-title">All Students</h2>
+                    <p class="page-subtitle" style="margin-bottom:0;">List of all registered students</p>
+                </div>
+                <button class="btn btn-secondary btn-sm" id="refreshBtn">Refresh</button>
+            </div>
+
+            <div id="tableAlertSuccess" class="alert alert-success"></div>
+            <div id="tableAlertError" class="alert alert-error"></div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="studentsTableBody">
+                    <!-- Rows are inserted here dynamically by view-students.js -->
+                </tbody>
+            </table>
+
+            <div id="emptyState" class="empty-state" style="display:none;">
+                No students found. Click "Add Student" from the dashboard to get started.
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/view-students.js"></script>
+</body>
+</html>

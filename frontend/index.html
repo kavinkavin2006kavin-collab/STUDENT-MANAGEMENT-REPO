@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+    index.html (Login Page)
+    -----------------------------------------------------
+    This is the FIRST page a user sees. It contains a
+    simple login form. When submitted, login.js sends the
+    username/password to the backend's /login API. If
+    correct, we save a token in localStorage and redirect
+    to the dashboard.
+    -----------------------------------------------------
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+            <h2>Student Management System</h2>
+            <p class="subtitle">Please log in to continue</p>
+
+            <!-- Alert box shown when login fails -->
+            <div id="loginAlert" class="alert alert-error"></div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username" autocomplete="username">
+                    <span class="error-text" id="usernameError">Username is required</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password" autocomplete="current-password">
+                    <span class="error-text" id="passwordError">Password is required</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="loginBtn">Login</button>
+            </form>
+
+            <div class="login-hint">
+                Demo credentials &mdash; Username: <strong>admin</strong> &nbsp;|&nbsp; Password: <strong>admin123</strong>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+    dashboard.html (Dashboard Page)
+    -----------------------------------------------------
+    The landing page after a successful login. Shows a
+    welcome message and quick links to the main features:
+    Add Student and View Students.
+    -----------------------------------------------------
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>Student Management System</h1>
+        <div class="nav-links">
+            <span>Welcome, <strong id="navUsername">User</strong></span>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add-student.html">Add Student</a>
+            <a href="view-students.html">View Students</a>
+            <a href="#" class="logout" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="welcome-box">
+            <h2 class="page-title">Welcome back!</h2>
+            <p class="page-subtitle">Manage your students easily from the options below.</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <a href="add-student.html" class="dashboard-card">
+                <div class="icon">➕</div>
+                <h3>Add Student</h3>
+                <p>Register a new student into the system</p>
+            </a>
+
+            <a href="view-students.html" class="dashboard-card">
+                <div class="icon">📋</div>
+                <h3>View Students</h3>
+                <p>See, update, or delete existing students</p>
+            </a>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+    add-student.html (Add Student Form)
+    -----------------------------------------------------
+    A simple form for adding a new student. On submit,
+    add-student.js validates the input and sends a POST
+    request to the backend's /students API.
+    -----------------------------------------------------
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student - Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>Student Management System</h1>
+        <div class="nav-links">
+            <span>Welcome, <strong id="navUsername">User</strong></span>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add-student.html">Add Student</a>
+            <a href="view-students.html">View Students</a>
+            <a href="#" class="logout" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="page-title">Add New Student</h2>
+            <p class="page-subtitle">Fill in the details below to register a student.</p>
+
+            <div id="formAlertSuccess" class="alert alert-success"></div>
+            <div id="formAlertError" class="alert alert-error"></div>
+
+            <form id="addStudentForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma">
+                    <span class="error-text" id="nameError">Name is required</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="e.g. priya@example.com">
+                    <span class="error-text" id="emailError">A valid email is required</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Course</label>
+                    <input type="text" id="course" name="course" placeholder="e.g. B.Sc Computer Science">
+                    <span class="error-text" id="courseError">Course is required</span>
+                </div>
+
+                <button type="submit" class="btn btn-success">Add Student</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/add-student.js"></script>
+</body>
+</html>
